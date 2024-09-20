@@ -32,6 +32,4 @@ Community
 Join our community forum to discuss the Unity 2D Port Community System, ask questions, and share your experiences. We encourage active participation and collaboration among community members.
 
 License
-The Unity 2D Port Community System is licensed under the [MIT License](https://opensource.org/licenses/MIT). This means that you are free to use, modify, and distribute the software for any purpose.   
-
-Note: This is a basic outline for a Wiki. You can customize it further to include more specific information and resources based on the needs of your project.
+The Unity 2D Port Community System is licensed under the [MIT License](https://opensource.org/licenses/MIT). This means that you are free to use, modify, and distribute the software for any purpose.
